@@ -1,6 +1,4 @@
-# Information related to WinRAR necessary for oneclickrar
-
-## Older Versions
+<!-- ## Older Versions
 
 The following table contains the version numbers for the older versions of WinRAR that are supported by oneclickrar.
 
@@ -25,67 +23,68 @@ The following table contains the version numbers for the older versions of WinRA
 | 600 |
 | 621 |
 | 700 |
-| 701 |
+| 701 | -->
 
-## Language Codes
+## Localized WinRAR versions
 
-The following table contains the language codes for the languages that are supported by WinRAR. The following example will install and license the Russian version of WinRAR.
+> [!NOTE]
+>
+> - 64-bit support was taken up from WinRAR 390.
+> - 32-bit support was dropped after WinRAR 611.
+>   Some languages were added at irregular timeframes
 
-```
-oneclickrar_x64_411ru.cmd
-```
-
----
-
-| Code | Language | Version Introduced | Version Dropped |
-| :-: | ------- | :-----: | :-------------: |
-| al | Albanian | 393 | – |
-| ar | Arabic | 393 | – |
-| am | Armenian | 393 | – |
-| by | Belarusian | 393 | – |
-| ba | Bosnian | 393 | – |
-| bur | Burmese (Myanmar) | 550 | – |
-| bg | Bulgarian | 393 | – |
-| ca | Catalan | 393 | – |
-| sc | Chinese Simplified | 393 | – |
-| tc | Chinese Traditional | 393 | – |
-| cro | Croatian | 393 | – |
-| cz | Czech | 393 | – |
-| dk | Danish | 393 | – |
-| nl | Dutch | 393 | – |
-| – | English | 393 | – |
-| est | Estonian | 393 | – |
-| fi | Finnish | 393 | – |
-| fr | French | 393 | – |
-| d | German | 393 | – |
-| el | Greek | 393 | – |
-| he | Hebrew | 393 | – |
-| hu | Hungarian | 393 | – |
-| id | Indonesian | 393 | – |
-| it | Italian | 393 | – |
-| j | Japanese | 393 | – |
-| kr | Korean | 393 | – |
-| ku | Kurdish | 393 | – |
-| lt | Lithuanian | 393 | – |
-| mk | Macedonian | 393 | – |
-| mn | Mongolian | 393 | – |
-| no | Norwegian | 393 | – |
-| prs | Persian | 393 | – |
-| pl | Polish | 393 | – |
-| pt | Portuguese | 393 | – |
-| br | Portuguese (Brazilian) | 393 | – |
-| ro | Romanian | 393 | – |
-| ru | Russian | 393 | – |
-| srbcyr | Serbian Cyrillic | 393 | – |
-| srblat | Serbian Latin | 393 | – |
-| sk | Slovak | 393 | – |
-| slv | Slovenian | 393 | – |
-| es | Spanish | 393 | – |
-| esla | Spanish (Latin American) | 393 | 420 |
-| sw | Swedish | 393 | – |
-| th | Thai | 393 | – |
-| tr | Turkish | 393 | – |
-| ukr | Ukrainian | 393 | – |
-| uz | Uzbek | 393 | – |
-| va | Valencian | 393 | – |
-| vn | Vietnamese | 393 | – |
+| Language                 |  Code  | Version Introduced | Last Supported Version |
+| ------------------------ | :----: | :----------------: | :--------------------: |
+| Arabic                   |   ar   |        393         |          701           |
+| Albanian                 |   al   |        393         |          521           |
+| Armenian                 |   am   |        393         |          701           |
+| Azerbaijani              |   az   |        393         |          624           |
+| Belarusian               |   by   |        393         |          531           |
+| Bosnian                  |   ba   |        393         |          371           |
+| Bulgarian                |   bg   |        393         |          701           |
+| Burmese (Myanmar)        |  bur   |        550         |          571           |
+| Catalan                  |   ca   |        393         |          701           |
+| Chinese Simplified       |   sc   |        393         |          701           |
+| Chinese Traditional      |   tc   |        393         |          701           |
+| Croatian                 |  cro   |        393         |          701           |
+| Czech                    |   cz   |        393         |          701           |
+| Danish                   |   dk   |        393         |          701           |
+| Dutch                    |   nl   |        393         |          701           |
+| English                  |   -    |        393         |          701           |
+| Euskera                  |   eu   |        393         |          701           |
+| Estonian                 |  est   |        393         |          531           |
+| Finnish                  |   fi   |        393         |          701           |
+| French                   |   fr   |        393         |          701           |
+| Galician                 |   gl   |        393         |          701           |
+| German                   |   d    |        393         |          701           |
+| Greek                    |   el   |        393         |          701           |
+| Hebrew                   |   he   |        393         |          624           |
+| Hungarian                |   hu   |        393         |          701           |
+| Indonesian               |   id   |        393         |          701           |
+| Italian                  |   it   |        393         |          701           |
+| Japanese                 |   jp   |        393         |          701           |
+| Korean                   |   kr   |        393         |          701           |
+| Lithuanian               |   lt   |        393         |          701           |
+| Macedonian               |   mk   |        393         |          420           |
+| Mongolian                |   mn   |        393         |          701           |
+| Norwegian                |   no   |        393         |          701           |
+| Persian                  |  prs   |        393         |          611           |
+| Polish                   |   pl   |        393         |          701           |
+| Portuguese               |   pt   |        393         |          701           |
+| Portuguese Brazilian     |   br   |        393         |          701           |
+| Romanian                 |   ro   |        393         |          701           |
+| Russian                  |   ru   |        393         |          701           |
+| Serbian Cyrillic         | srbcyr |        393         |          624           |
+| Serbian Latin            | srblat |        393         |          400           |
+| Slovak                   |   sk   |        393         |          701           |
+| Slovenian                |  slv   |        393         |          701           |
+| Spanish                  |   es   |        393         |          701           |
+| Spanish (Latin American) |   ln   |        393         |          420           |
+| Spanish Colombian        |  esco  |        393         |          602           |
+| Swedish                  |   sw   |        393         |          701           |
+| Thai                     |   th   |        393         |          701           |
+| Turkish                  |   tr   |        393         |          701           |
+| Ukrainian                |   uk   |        393         |          701           |
+| Uzbek                    |   uz   |        393         |          530           |
+| Valencian                |   va   |        393         |          420           |
+| Vietnamese               |   vn   |        393         |          701           |
