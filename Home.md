@@ -33,7 +33,7 @@ The following table contains the version numbers for the older versions of WinRA
 > - 32-bit support was dropped after WinRAR 611.
 >   Some languages were added at irregular timeframes
 
-| Language                 |  Code  | Version Introduced | Last Supported Version |
+| Language                 |  Tag   | Version Introduced | Last Supported Version |
 | ------------------------ | :----: | :----------------: | :--------------------: |
 | Arabic                   |   ar   |        393         |          701           |
 | Albanian                 |   al   |        393         |          521           |
