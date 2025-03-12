@@ -37,53 +37,53 @@ The following table contains the version numbers for the older versions of WinRA
 | ------------------------ | :----: | :----------------: | :--------------------: |
 | Arabic                   |   ar   |        393         |          701           |
 | Albanian                 |   al   |        393         |          521           |
-| Armenian                 |   am   |        393         |          701           |
-| Azerbaijani              |   az   |        393         |          624           |
+| Armenian                 |   am   |        393         |          710           |
+| Azerbaijani              |   az   |        393         |          710           |
 | Belarusian               |   by   |        393         |          531           |
 | Bosnian                  |   ba   |        393         |          371           |
-| Bulgarian                |   bg   |        393         |          701           |
+| Bulgarian                |   bg   |        393         |          710           |
 | Burmese (Myanmar)        |  bur   |        550         |          571           |
 | Catalan                  |   ca   |        393         |          701           |
-| Chinese Simplified       |   sc   |        393         |          701           |
-| Chinese Traditional      |   tc   |        393         |          701           |
+| Chinese Simplified       |   sc   |        393         |          710           |
+| Chinese Traditional      |   tc   |        393         |          710           |
 | Croatian                 |  cro   |        393         |          701           |
 | Czech                    |   cz   |        393         |          701           |
-| Danish                   |   dk   |        393         |          701           |
-| Dutch                    |   nl   |        393         |          701           |
-| English                  |   -    |        393         |          701           |
+| Danish                   |   dk   |        393         |          710           |
+| Dutch                    |   nl   |        393         |          710           |
+| English                  |   -    |        393         |          710           |
 | Euskera                  |   eu   |        393         |          701           |
 | Estonian                 |  est   |        393         |          531           |
 | Finnish                  |   fi   |        393         |          701           |
-| French                   |   fr   |        393         |          701           |
+| French                   |   fr   |        393         |          710           |
 | Galician                 |   gl   |        393         |          701           |
-| German                   |   d    |        393         |          701           |
+| German                   |   d    |        393         |          710           |
 | Greek                    |   el   |        393         |          701           |
 | Hebrew                   |   he   |        393         |          624           |
-| Hungarian                |   hu   |        393         |          701           |
-| Indonesian               |   id   |        393         |          701           |
-| Italian                  |   it   |        393         |          701           |
+| Hungarian                |   hu   |        393         |          710           |
+| Indonesian               |   id   |        393         |          710           |
+| Italian                  |   it   |        393         |          710           |
 | Japanese                 |   jp   |        393         |          701           |
 | Korean                   |   kr   |        393         |          701           |
-| Lithuanian               |   lt   |        393         |          701           |
+| Lithuanian               |   lt   |        393         |          710           |
 | Macedonian               |   mk   |        393         |          420           |
-| Mongolian                |   mn   |        393         |          701           |
+| Mongolian                |   mn   |        393         |          710           |
 | Norwegian                |   no   |        393         |          701           |
 | Persian                  |  prs   |        393         |          611           |
 | Polish                   |   pl   |        393         |          701           |
-| Portuguese               |   pt   |        393         |          701           |
-| Portuguese Brazilian     |   br   |        393         |          701           |
-| Romanian                 |   ro   |        393         |          701           |
-| Russian                  |   ru   |        393         |          701           |
+| Portuguese               |   pt   |        393         |          710           |
+| Portuguese Brazilian     |   br   |        393         |          710           |
+| Romanian                 |   ro   |        393         |          710           |
+| Russian                  |   ru   |        393         |          710           |
 | Serbian Cyrillic         | srbcyr |        393         |          624           |
 | Serbian Latin            | srblat |        393         |          400           |
 | Slovak                   |   sk   |        393         |          701           |
-| Slovenian                |  slv   |        393         |          701           |
+| Slovenian                |  slv   |        393         |          710           |
 | Spanish                  |   es   |        393         |          701           |
 | Spanish (Latin American) |   ln   |        393         |          420           |
 | Spanish Colombian        |  esco  |        393         |          602           |
-| Swedish                  |   sw   |        393         |          701           |
-| Thai                     |   th   |        393         |          701           |
-| Turkish                  |   tr   |        393         |          701           |
+| Swedish                  |   sw   |        393         |          710           |
+| Thai                     |   th   |        393         |          710           |
+| Turkish                  |   tr   |        393         |          710           |
 | Ukrainian                |   uk   |        393         |          701           |
 | Uzbek                    |   uz   |        393         |          530           |
 | Valencian                |   va   |        393         |          420           |
